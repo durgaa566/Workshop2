@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="hero">
+  <video autoplay loop muted id="video-background">
+      <source src="Background.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+  </video>
+
+  <nav class="navbar">
+      <span class="logo">My Portfolio</span>
+
+      <ul class="nav-links" id="nav-links">
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#skills">My Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button class="menu-toggle" id="menu-button" aria-expanded="false">
+          ☰
+      </button>
+  </nav>
+
+  <div class="hero-content">
+      <h1>Durga Shahi</h1>
+  </div>
+</header>
+
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>Hello, My name is Durga Shahi. I am currently studying Cyber Security and Ethical Hacking.</p>
+</section>
+
+
+<section id="skills">
+  <h2>My Skills</h2>
+  <div class="skills-container">
+      <span class="skill-item">1. HTML <br></span>
+      <span class="skill-item">2. CSS <br></span>
+      <span class="skill-item">3. JavaScript <br></span>
+      <span class="skill-item">4. Networking <br></span>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>My Projects</h2>
+
+  <div id="projects-grid">
+      <div class="project-card">
+          <img src="Public/Weather.png" width="500" alt="Weather App Screenshot">
+      </div>
+  </div>
+</section>
+ 
+<section id="contact">
+  <h2>Contact Me</h2>
+  <form id="contact-form">
+      <label>Name:</label>
+      <input type="text" id="name" required>
+
+      <label>Email:</label>
+      <input type="email" id="email" required>
+
+      <label>Message:</label>
+      <textarea id="message" required></textarea>
+
+      <button type="submit">Send</button>
+  </form>
+
+  <p id="status-message"></p>
+</section>
+
+<footer>
+  <p>Copyright © 2023 Durga Shahi. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
